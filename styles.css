@@ -1,0 +1,28 @@
+/* 
+ * This file contains custom CSS styles for the Knowledge Base Builder plugin.
+ * Currently empty - add custom styles as needed.
+ */
+
+.knowledge-builder-modal {
+    padding: 20px;
+}
+
+.knowledge-builder-modal h2 {
+    margin-bottom: 10px;
+}
+
+.knowledge-builder-modal ul {
+    margin: 15px 0;
+    padding-left: 20px;
+}
+
+.knowledge-builder-modal li {
+    margin: 5px 0;
+}
+
+.modal-button-container {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+    gap: 10px;
+}
